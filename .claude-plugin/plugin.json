@@ -1,0 +1,19 @@
+{
+  "name": "startupperks",
+  "displayName": "StartupPerks",
+  "version": "1.0.0",
+  "description": "Find the startup credits and perks a company qualifies for (AWS Activate, Google for Startups, Microsoft for Startups, NVIDIA Inception, AI API credits, banking, SaaS) from StartupPerks' source-cited catalog of 3,000+ programs.",
+  "author": {
+    "name": "StartupPerks",
+    "email": "hello@startupperks.co",
+    "url": "https://startupperks.co"
+  },
+  "homepage": "https://startupperks.co/mcp-server",
+  "repository": "https://github.com/founden-bot/startupperks-claude-plugin",
+  "license": "MIT",
+  "keywords": ["startup credits", "startup perks", "cloud credits", "AWS Activate", "founders", "startup programs"],
+  "documentationUrl": "https://startupperks.co/mcp-server",
+  "supportUrl": "https://startupperks.co/mcp-server",
+  "privacyPolicyUrl": "https://startupperks.co/legal/privacy",
+  "termsOfServiceUrl": "https://startupperks.co/legal/terms"
+}
