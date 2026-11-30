@@ -1,0 +1,14 @@
+{
+  "name": "startupperks",
+  "description": "StartupPerks: the startup credits and perks a company qualifies for, from a source-cited catalog of 3,000+ programs.",
+  "owner": {
+    "name": "StartupPerks",
+    "email": "hello@startupperks.co"
+  },
+  "plugins": [
+    {
+      "name": "startupperks",
+      "source": "./"
+    }
+  ]
+}
