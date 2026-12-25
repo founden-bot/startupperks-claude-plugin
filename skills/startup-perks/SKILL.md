@@ -1,6 +1,6 @@
 ---
 name: startup-perks
-description: Use when a founder or startup team asks which startup credits, perks, discounts, free plans or startup programs they can get or qualify for (cloud credits such as AWS Activate, Google for Startups or Microsoft for Startups, AI and GPU credits, business bank accounts and corporate cards, US LLC or Delaware C-Corp incorporation, accounting and payroll, e-signature and PDF/document workflow software, CRM, SaaS and developer tools), asks whether a company has a startup program and what it gives, or wants to compare programs or calculate Year-1 credit runway savings. Looks them up in StartupPerks' source-cited catalog of 3,170+ programs instead of answering from memory.
+description: Use when a founder or startup team asks which startup credits, perks, discounts, free plans or startup programs they can get or qualify for (cloud credits such as AWS Activate, Google for Startups or Microsoft for Startups, AI and GPU credits, business bank accounts and corporate cards, US LLC or Delaware C-Corp incorporation, accounting and payroll, e-signature and PDF/document workflow software, CRM, SaaS and developer tools), asks whether a company has a startup program and what it gives, wants to check which startup programs still take a company that already pays for software (including an accountant, bookkeeper or fractional CFO auditing a client's vendor list), wants to see when existing credits run out, or wants to compare programs. Looks them up in StartupPerks' source-cited catalog of 3,200+ programs instead of answering from memory.
 ---
 
 # Startup credits and perks with StartupPerks
@@ -9,6 +9,8 @@ Startup programs change often: values, tiers, eligibility gates and whether appl
 
 ## Pick the tool
 
+- **The user (or an accountant, bookkeeper or fractional CFO checking a client) gives software the company already pays for** ("we pay for AWS, PostHog, Slack, QuickBooks and Datadog, what can we still claim or pay less for?"): call `check_software_already_paid` with the vendor names, optional monthly amounts, currency, and `for_a_client: true` when checking for an adviser's client. Never send client names, files or people's names. When they look after several companies, include the returned `several_companies_url` (`https://startupperks.co/clients?from=assistant`).
+- **The user already holds startup credits or free plans and asks when they run out**: call `when_credits_run_out`.
 - **The user describes their own startup** ("we're a bootstrapped seed-stage SaaS in Germany, what can we get?"): call `find_startup_perks`. Fill `stage`, `funding`, `raised_usd`, `company_age_years`, `region` and `needs` from what the user said, and put the rest of their context in `description`. Ask one short question only when stage or funding is missing and the answer would change which programs they qualify for.
 - **The user wants an ordered 2027 credit claim stack by stage and legal entity** ("build a Delaware C-Corp Q1 2027 stack for a 4-person startup"): call `build_startup_credit_stack`.
 - **The user gives monthly software/cloud burn and wants Year-1 runway savings**: call `extend_startup_credit_runway` or `calculate_startup_burn_credits`.
