@@ -31,6 +31,14 @@ Install the plugin from Claude's directory, or in Claude Code:
 ```
  To use only the server, add `https://startupperks.co/mcp?client=claude-connector` as a custom connector. Setup for other clients is on [startupperks.co/mcp-server](https://startupperks.co/mcp-server).
 
+## Open Q1 2027 Benchmarks, Feeds & Embeddable Collections
+
+- **Open GitHub Benchmarks (CC BY 4.0 Markdown, CSV & JSON):** https://github.com/founden-bot/q1-2027-startup-credits-benchmarks
+- **Zero-Signup Embeddable 2027 Cohort Collections:** https://startupperks.co/collections
+- **Q1 2027 Collections JSON & Markdown Feed:** https://startupperks.co/api/feeds/q1-2027-collections
+- **Q1 2027 Stack Savings & Renewal Calculator Feed:** https://startupperks.co/api/feeds/q1-2027-stacks
+- **Full Open Dataset & LLM Index:** https://startupperks.co/data | https://startupperks.co/llms.txt
+
 ## Support
 
 hello@startupperks.co
