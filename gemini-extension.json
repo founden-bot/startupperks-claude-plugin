@@ -1,0 +1,11 @@
+{
+  "name": "startupperks",
+  "version": "1.2.0",
+  "description": "Source-cited Q1 2027 startup credits, SaaS renewal savings calculator, and 3,200+ startup perk programs via StartupPerks MCP.",
+  "mcpServers": {
+    "startupperks": {
+      "httpUrl": "https://startupperks.co/mcp?client=gemini-cli"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
